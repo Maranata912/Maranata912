@@ -7,7 +7,6 @@ I love breaking things (ethically), fixing bugs, and learning something new ever
 
 ## 🚀 My Journey So Far
 
-- 🔐 Cybersecurity (Ethical Hacking, Bug Bounty, Digital Forensics)
 - 🐍 Python (scripts, automation, password tools)
 - 🐧 Linux (terminal wizardry, privacy tools)
 - 🌐 Web basics (HTML, CSS)
@@ -23,8 +22,6 @@ Currently working on a group project called **Privacy Checker** and exploring to
 - C++
 - Linux 🐧
 - HTML + CSS 🌐
-- Git & GitHub 🔧
-- Burp Suite, OWASP ZAP 🕵️‍♀️
 
 ---
 
